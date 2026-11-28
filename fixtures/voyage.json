@@ -82,5 +82,31 @@
       "at": "2026-12-19T15:00:00Z",
       "payment": "ADV20"
     }
+  ],
+  "deliveredBundles": [
+    {
+      "ref": "BATCH51",
+      "site": "POS9",
+      "receivedAt": "2026-12-19T15:06:00Z",
+      "sequences": [
+        21
+      ]
+    },
+    {
+      "ref": "BATCH52",
+      "site": "POS9",
+      "receivedAt": "2026-12-19T15:11:00Z",
+      "sequences": [
+        20
+      ]
+    },
+    {
+      "ref": "BATCH53",
+      "site": "POS9",
+      "receivedAt": "2026-12-19T15:12:00Z",
+      "sequences": [
+        20
+      ]
+    }
   ]
 }
