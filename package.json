@@ -8,6 +8,8 @@
   },
   "scripts": {
     "start": "node sim/partner.mjs",
+    "start:ledger": "node src/server.mjs",
+    "demo": "node sim/demo.mjs",
     "test": "node --test test/*.test.mjs"
   }
 }
