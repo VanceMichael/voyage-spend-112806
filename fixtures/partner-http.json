@@ -1,0 +1,51 @@
+{
+  "routes": [
+    {
+      "method": "GET",
+      "path": "/shore/pos/POS9/sync",
+      "request": null,
+      "responses": [
+        [
+          200,
+          {
+            "site": "POS9",
+            "seenRevocation": false,
+            "watermark": 19
+          }
+        ],
+        [
+          200,
+          {
+            "site": "POS9",
+            "seenRevocation": true,
+            "watermark": 21,
+            "sealedGrant": "OFF52"
+          }
+        ]
+      ],
+      "notes": "watermark 是已封存到该序号的独立确认。并不替代缺失流水。"
+    },
+    {
+      "method": "GET",
+      "path": "/merchants/sales/S8",
+      "request": null,
+      "responses": [
+        [
+          200,
+          {
+            "refund": "unconfirmed"
+          }
+        ],
+        [
+          200,
+          {
+            "refund": "applied",
+            "currency": "VND",
+            "minor": 175000
+          }
+        ]
+      ],
+      "notes": "岸上退款必须按原销售确认。"
+    }
+  ]
+}

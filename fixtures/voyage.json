@@ -1,0 +1,49 @@
+{
+  "voyage": "Q25",
+  "baseCurrency": "CNY",
+  "fx": {
+    "VND": {
+      "minorUnitsPerBase": 3500,
+      "rateRef": "FX1"
+    },
+    "HKD": {
+      "minorUnitsPerBase": 11,
+      "rateRef": "FX2"
+    }
+  },
+  "family": {
+    "id": "F18",
+    "guarantor": "P1",
+    "depositFen": 100000,
+    "payment": "ADV9",
+    "sub": [
+      {
+        "band": "B2",
+        "capFen": 25000,
+        "categories": [
+          "meal"
+        ]
+      },
+      {
+        "band": "B3",
+        "capFen": 20000,
+        "categories": [
+          "meal",
+          "souvenir"
+        ]
+      }
+    ]
+  },
+  "permits": [
+    {
+      "ref": "OFF52",
+      "band": "B2",
+      "site": "POS9",
+      "currency": "VND",
+      "category": "meal",
+      "maximumMinor": 350000,
+      "expires": "2026-12-19T13:00:00Z"
+    }
+  ],
+  "unitRule": "minorUnitsPerBase 表示外币最小单位兑人民币一元，换算到分后单笔向上取整。退货按原交易换算，完整退货冲回原人民币分值。"
+}

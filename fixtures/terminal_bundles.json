@@ -1,0 +1,31 @@
+[
+  {
+    "site": "POS9",
+    "seq": 20,
+    "sale": "S8",
+    "ref": "OFF52",
+    "kind": "purchase",
+    "minor": 175000,
+    "currency": "VND",
+    "ended": "2026-12-19T12:07:00Z"
+  },
+  {
+    "site": "POS9",
+    "seq": 20,
+    "sale": "S8",
+    "ref": "OFF52",
+    "kind": "purchase",
+    "minor": 175000,
+    "currency": "VND",
+    "ended": "2026-12-19T12:07:00Z"
+  },
+  {
+    "site": "POS9",
+    "seq": 21,
+    "sale": "S8",
+    "kind": "refund",
+    "minor": 175000,
+    "currency": "VND",
+    "ended": "2026-12-19T12:22:00Z"
+  }
+]
