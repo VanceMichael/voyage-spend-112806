@@ -22,6 +22,12 @@
         "capFen": 25000,
         "categories": [
           "meal"
+        ],
+        "blockedWindows": [
+          {
+            "from": "2026-12-19T12:30:00Z",
+            "until": "2026-12-19T13:00:00Z"
+          }
         ]
       },
       {
@@ -45,5 +51,36 @@
       "expires": "2026-12-19T13:00:00Z"
     }
   ],
-  "unitRule": "minorUnitsPerBase 表示外币最小单位兑人民币一元，换算到分后单笔向上取整。退货按原交易换算，完整退货冲回原人民币分值。"
+  "unitRule": "minorUnitsPerBase 表示外币最小单位兑人民币一元，换算到分后单笔向上取整。退货按原交易换算，完整退货冲回原人民币分值。",
+  "permitEvents": [
+    {
+      "ref": "G52",
+      "kind": "issued",
+      "permit": "OFF52",
+      "at": "2026-12-19T11:50:00Z"
+    },
+    {
+      "ref": "RV9",
+      "kind": "requestedRevocation",
+      "permit": "OFF52",
+      "at": "2026-12-19T12:01:00Z"
+    }
+  ],
+  "accountEvents": [
+    {
+      "ref": "CLOSE-Q25",
+      "kind": "departingSettlement",
+      "family": "F18",
+      "at": "2026-12-19T12:18:00Z",
+      "payment": "ADV9"
+    },
+    {
+      "ref": "OPEN-Q26",
+      "kind": "depositOpened",
+      "family": "F18",
+      "voyage": "Q26",
+      "at": "2026-12-19T15:00:00Z",
+      "payment": "ADV20"
+    }
+  ]
 }
